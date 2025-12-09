@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 
 # Environment variables
 load_dotenv()
-TOKEN = os.getenv('TELEGRAM_BOT_TOKEN')
+TOKEN = os.getenv('8103236910:AAGS4YR_YGEfK3__VDCzYFPPYN1taN5a3rs')
 
 # Ma'lumotlarni saqlash uchun SQLite bazasi
 class Database:
